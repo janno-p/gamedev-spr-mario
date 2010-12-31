@@ -1,21 +1,12 @@
-using System;
-
 namespace SprMario
 {
-#if WINDOWS || XBOX
-    static class Program
+    public static class Program
     {
-        /// <summary>
-        /// The main entry point for the application.
-        /// </summary>
-        static void Main(string[] args)
+        public static void Main()
         {
-            using (Game1 game = new Game1())
-            {
+            using (var game = new Game1())
                 game.Run();
-            }
         }
     }
-#endif
 }
 
